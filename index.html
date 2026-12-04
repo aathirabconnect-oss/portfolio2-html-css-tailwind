@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PORTFOIO</title>
+  
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+      rel="stylesheet"
+    />
+
+   
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+   
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+.nav a:hover{
+color: violet;
+}
+
+.home-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-image img {
+    width: 400px;
+    animation: float 3s ease-in-out infinite;
+}
+
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+
+.star {
+    position: absolute;
+    color: violet;
+    font-size: 25px;
+    animation: twinkle 2s ease-in-out infinite;
+}
+
+.star1 {
+    top: 15%;
+    left: 5%;
+}
+
+.star2 {
+    top: 35%;
+    right: 5%;
+    animation-delay: 0.5s;
+}
+
+.star3 {
+    bottom: 25%;
+    left: 1%;
+    animation-delay: 1s;
+}
+
+.star4 {
+    bottom: 15%;
+    right: 1%;
+    animation-delay: 1.5s;
+}
+
+
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.2;
+        transform: scale(0.7);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+
+
+
+
+
+
+
+
+.skill-card:hover {
+            transform: translateY(-10px);
+            border-color: violet;
+            box-shadow: 0 0 25px purple;
+        }
+        .journey-card{
+            position: relative;
+        }
+
+        .journey-card::before {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background: violet;
+    border-radius: 50%;
+    position: absolute;
+    left: -48px;
+    top: 35px;
+    box-shadow: 0 0 15px violet;
+    transition: 0.5s ease;
+}
+.art-card img {
+    transition: 0.5s ease;
+}
+
+.art-card:hover img {
+    transform: scale(1.1);
+}
+
+.art-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    text-align: left;
+    color: white;
+    font-size: 18px;
+    background: linear-gradient(transparent, rgb(13, 0, 26));
+    transition: 0.4s ease;
+}
+
+
+.art-label {
+    color: violet;
+    
+}
+
+
+
+.contact-input {
+    background-color: rgb(16, 13, 28);
+    color: white;
+    border: 1px solid rgb(71, 52, 94);
+   
+    transition: 0.3s ease;
+}
+
+.contact-input:focus {
+    border-color: violet;
+    box-shadow: 0 0 12px rgba(238, 130, 238, 0.2);
+}
+
+
+.contact-btn {
+    cursor: pointer;
+    border: none;
+    transition: 0.4s ease;
+   
+    font-size: 16px;
+}
+
+.contact-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(161, 91, 232, 0.5);
+}
+
+
+
+.social-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: rgb(36, 26, 53);
+    border: 1px solid rgb(71, 52, 94);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: violet;
+    text-decoration: none;
+    transition: 0.4s ease;
+}
+
+.social-icon:hover {
+    background-color: violet;
+    color: rgb(23, 12, 37);
+    transform: translateY(-5px);
+}
+
+    </style>
+  </head>
+  <body style="background-color: rgb(13, 0, 26)" class="text-white">
+    <header
+      style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        background-color: rgb(13, 0, 26);
+      "
+      class="flex justify-between items-center py-2 border-b border-gray-800 border-b-2"
+    >
+      <div class="mx-[140px]">
+      <img style="height: 100px;width: 100px; border-radius: 50%; object-fit: cover;" src="./assets/Dreamy Purple Creative Coding Workspace.png" alt="">
+      </div>
+      <div  style="gap: 30px" class="flex nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skill">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#artwork">Artwork</a>
+        <a href="">Contact</a>
+      </div>
+      <div>
+        <button
+          style="
+            border: 2px solid violet;
+            border-radius: 30px;
+            width: 120px;
+            margin-right: 140px;
+          "
+          class="p-3"
+        >
+          Let's Talk
+        </button>
+      </div>
+    </header>
+
+    <section id="home" style="padding-top: 120px" class="grid grid-cols-2 mx-[140px]">
+      <div style="transition: 3s ease;"  data-aos="fade-right">
+        <div>
+          <button
+            style="
+              border: 1px solid violet;
+              width: 150px;
+              background-color: rgb(38, 8, 65);
+            "
+            class="rounded-full p-3 my-10"
+          >
+            Hello, I'm ✨
+          </button>
+        </div>
+        <h1   style=" font-family: 'Playfair Display', serif;" class="text-8xl mb-6">Aathira <span style="color: violet;">B.</span></h1>
+        <h3 class="text-4xl mb-6">Web Developer <span style=" font-family: 'Playfair Display', serif;
+            font-style: italic;color: violet;">&</span> Artist</h3>
+        <p
+          style="font-size: 17px; color: rgb(240, 203, 240); line-height: 2rem"
+          class="mb-8"
+        >
+          Crafting beautiful web experiences and turning creative ideas <br />
+          into digital realities. A little code, a little art and a lot of
+          <br />
+          imagination.
+        </p>
+        <div class="flex gap-4">
+          <button
+            style="background-color: violet"
+            class="rounded-full px-4 py-3 text-black"
+          >
+            Explore My Work &rarr;
+          </button>
+          <button
+            style="border: 2px solid violet; width: 150px"
+            class="rounded-full p-3"
+          >
+            Let's Connect
+          </button>
+        </div>
+      </div>
+      <div style="transition: 3s ease;" data-aos="zoom-in" class="home-image">
+          <span class="star star1">✦</span>
+    <span class="star star2">✧</span>
+    <span class="star star3">✦</span>
+    <span class="star star4">✧</span>
+        <img style="height: 80vh;
+    width: auto; 
+    object-fit: contain;" src="./assets/Animated Burgundy-Haired Character Portrait Grid (1).png" alt="" />
+      </div>
+    </section>
+
+    <section id="about" class="mt-20 flex justify-between items-center mx-[140px] mb-20">
+      <div data-aos="fade-right" style="transition: 5s ease;">
+        <img style="height: 80vh;
+    width: auto; 
+    object-fit: contain;margin-left: -50px;" src="./assets/Professional Anime Woman Typing on Laptop.png" alt="" />
+      </div>
+      <div>
+        <p data-aos="fade-up" style="letter-spacing: 2px; color: violet; margin-bottom: 20px">
+          A LITTLE ABOUT ME
+        </p>
+        <div data-aos="fade-left">
+            <h1  class="text-5xl" style="margin-bottom: 20px; font-family: 'Playfair Display', serif;">About <span style="color: violet;">Me</span></h1>
+        <p
+          style="
+            line-height: 2rem;
+            margin-bottom: 20px;
+            color: rgb(240, 203, 240);
+          "
+        >
+          Hello! I'm Aathira, a passionate web developer and artist who loves
+          exploring creativity in both <br />
+          technology and art.
+        </p>
+        <p
+          style="
+            line-height: 2rem;
+            margin-bottom: 20px;
+            color: rgb(240, 203, 240);
+          "
+        >
+          I enjoy building visually appealing websites, experimenting with new
+          design ideas and bringing  <br>
+          concepts to life through code. For me, creativity is not limited to a
+          canvas. It can also live inside a 
+          website.
+        </p>
+        <p
+          style="
+            line-height: 2rem;
+            margin-bottom: 20px;
+            color: rgb(240, 203, 240);
+          "
+        >
+          My journey is all about learning, creating, improving and discovering
+          new ways to make the digital 
+          world more beautiful.
+        </p>
+        </div>
+        <div class="flex items-center gap-5">
+          <div
+            style="
+              background-color: rgb(38, 8, 65);
+              border-radius: 15px;
+              border: 1px solid violet;
+              padding: 30px;
+            "
+          >
+            <p style="color: violet; font-weight: bold">Web</p>
+            <p>Development</p>
+          </div>
+          <div
+            style="
+              background-color: rgb(38, 8, 65);
+              border-radius: 15px;
+              border: 1px solid violet;
+              padding: 30px;
+            "
+          >
+            <p style="color: violet; font-weight: bold">Art</p>
+            <p>Creativity</p>
+          </div>
+          <div
+            style="
+              background-color: rgb(38, 8, 65);
+              border-radius: 15px;
+              border: 1px solid violet;
+              padding: 30px;
+            "
+          >
+            <p style="color: violet; font-weight: bold">Design</p>
+            <p>Exploration</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skill" style="background-color: rgb(19, 2, 33); padding-top: 30px">
+      <p  data-aos="fade-up"
+        style="color: violet; letter-spacing: 2px; margin-bottom: 20px"
+        class="text-center"
+      >
+        WHAT I WORK WITH
+      </p>
+      <h1  data-aos="fade-up" style="margin-bottom: 40px; font-family: 'Playfair Display', serif;" class="text-center text-5xl">
+        My <span style="color: violet;">Skills</span>
+      </h1>
+
+      <div class="grid grid-cols-4 mx-[140px] gap-10">
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="100"
+          style="transition: 3s ease;
+            background-color: rgb(38, 8, 65);
+            border-radius: 15px;
+            border: 1px solid rgb(224, 169, 224);
+            padding: 30px;
+          "
+        >
+          <div
+            style="color: violet; margin-bottom: 15px"
+            class="text-center text-4xl"
+          >
+            <i class="fa-brands fa-html5"></i>
+          </div>
+          <h1 style="font-weight: bold" class="text-center">HTML5</h1>
+          <p style="color: rgb(240, 203, 240)" class="text-center">
+            Building structured web pages
+          </p>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="200"
+          style=" transition: 3s ease;
+            background-color: rgb(38, 8, 65);
+            border-radius: 15px;
+            border: 1px solid rgb(224, 169, 224);
+            padding: 30px;
+          "
+        >
+          <div
+            style="color: violet; margin-bottom: 15px"
+            class="text-center text-4xl"
+          >
+            <i class="fa-brands fa-css3-alt"></i>
+          </div>
+          <h1 style="font-weight: bold" class="text-center">CSS3</h1>
+          <p style="color: rgb(240, 203, 240)" class="text-center">
+            Styling and creative layouts
+          </p>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="300"
+          style=" transition: 3s ease;
+            background-color: rgb(38, 8, 65);
+            border-radius: 15px;
+            border: 1px solid rgb(224, 169, 224);
+            padding: 30px;
+          "
+        >
+          <div
+            style="color: violet; margin-bottom: 15px"
+            class="text-center text-4xl"
+          >
+            <i class="fa-brands fa-bootstrap"></i>
+          </div>
+          <h1 style="font-weight: bold" class="text-center">Bootstrap</h1>
+          <p style="color: rgb(240, 203, 240)" class="text-center">
+            Responsive UI components
+          </p>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="400"
+          style=" transition: 3s ease;
+            background-color: rgb(38, 8, 65);
+            border-radius: 15px;
+            border: 1px solid rgb(224, 169, 224);
+            padding: 30px;
+          "
+        >
+          <div
+            style="color: violet; margin-bottom: 15px"
+            class="text-center text-4xl"
+          >
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <h1 style="font-weight: bold" class="text-center">Tailwind</h1>
+          <p style="color: rgb(240, 203, 240)" class="text-center">
+            Utility-based styling
+          </p>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="100"
+          style=" transition: 3s ease;
+            background-color: rgb(38, 8, 65);
+            border-radius: 15px;
+            border: 1px solid rgb(224, 169, 224);
+            padding: 30px;
+          "
+        >
+          <div
+            style="color: violet; margin-bottom: 15px"
+            class="text-center text-4xl"
+          >
+            <i class="fa-brands fa-square-js"></i>
+          </div>
+          <h1 style="font-weight: bold" class="text-center">JavaScript</h1>
+          <p style="color: rgb(240, 203, 240)" class="text-center">
+            Currently exploring
+          </p>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="200"
+          style=" transition: 3s ease;
+            background-color: rgb(38, 8, 65);
+            border-radius: 15px;
+            border: 1px solid rgb(224, 169, 224);
+            padding: 30px;
+          "
+        >
+          <div
+            style="color: violet; margin-bottom: 15px"
+            class="text-center text-4xl"
+          >
+            <i class="fa-solid fa-pen-nib"></i>
+          </div>
+          <h1 style="font-weight: bold" class="text-center">UI Design</h1>
+          <p style="color: rgb(240, 203, 240)" class="text-center">
+            Creative visual layouts
+          </p>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="300"
+          style=" transition: 3s ease;
+            background-color: rgb(38, 8, 65);
+            border-radius: 15px;
+            border: 1px solid rgb(224, 169, 224);
+            padding: 30px;
+          "
+        >
+          <div
+            style="color: violet; margin-bottom: 15px"
+            class="text-center text-4xl"
+          >
+            <i class="fa-solid fa-palette"></i>
+          </div>
+          <h1 style="font-weight: bold" class="text-center">Art & Design</h1>
+          <p style="color: rgb(240, 203, 240)" class="text-center">
+            Illustration and imagination
+          </p>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="400"
+          style=" transition: 3s ease;
+            background-color: rgb(38, 8, 65);
+            border-radius: 15px;
+            border: 1px solid rgb(224, 169, 224);
+            padding: 30px;
+          "
+        >
+          <div
+            style="color: violet; margin-bottom: 15px"
+            class="text-center text-4xl"
+          >
+            <i class="fa-solid fa-lightbulb"></i>
+          </div>
+          <h1 style="font-weight: bold" class="text-center">Creativity</h1>
+          <p style="color: rgb(240, 203, 240)" class="text-center">
+            Ideas and exploration
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" style=" padding-top: 50px;padding-bottom: 30px;">
+      <p data-aos="fade-up" style="color: violet;letter-spacing: 2px;" class="text-center">THING I'VE CREATED</p>
+      <h1 data-aos="fade-up" style="margin-bottom: 40px;font-family: 'Playfair Display', serif;" class="text-center text-5xl">My <span style="color: violet;">Projects</span></h1>
+
+      <div class="grid grid-cols-4 mx-[140px] gap-6">
+        <div data-aos="fade-up" data-aos-delay="100" style="border: 1px solid gray; border-radius: 20px;   background-color: rgb(38, 8, 65);">
+        <div>  <img style="object-fit: cover;height: 200px;width: 400px;border-radius: 20px 20px 0 0;"  src="./assets/porfolio-img-one.webp" alt="" /></div>
+          <h1 style="font-weight: bolder;" class="p-3 text-2xl">Creative Portfolio</h1>
+          <p style="color: rgb(240, 203, 240)" class="p-3">
+            A modern portfolio website featuring creative 
+            layouts, elegant styling and smooth animations.
+          </p>
+          <div style="color: violet;" class="flex p-3 gap-4 ">
+            <button>HTML</button>
+            <button>CSS</button>
+            <p>View Project</p>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="200" style="border: 1px solid gray; border-radius: 20px;   background-color: rgb(38, 8, 65);">
+          
+           <div> <img style="object-fit: cover; height: 200px;width: 400px;border-radius: 20px 20px 0 0;"  src="./assets/portfolio-img-2.webp" alt="" /></div>
+            <h1 style="font-weight: bolder;" class="p-3 text-2xl">The Olive Table</h1>
+            <p style="color: rgb(240, 203, 240)" class="p-3">
+              A classy restaurant website with elegant food 
+              displays, beautiful layouts and a modern design.
+            </p>
+            <div style="color: violet;" class="flex p-3 gap-4">
+              <button>HTML</button>
+              <button>CSS</button>
+              <p>View Project</p>
+            </div>
+          
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="300" style="border: 1px solid gray; border-radius: 20px;   background-color: rgb(38, 8, 65);">
+          
+           <div> <img style="object-fit: cover;height: 200px;width: 400px;border-radius: 20px 20px 0 0;" src="./assets/portfolio-img-3.jpg" alt="" /></div>
+            <h1 style="font-weight: bolder;" class="p-3 text-2xl">Luminar Website</h1>
+            <p style="color: rgb(240, 203, 240)" class="p-3">A minimal creative website designed for an  institution.</p>
+            <div style="margin-top: 28px;color: violet;" class="flex p-3 gap-4 ">
+              <button>HTML</button>
+              <button>CSS</button>
+              <p>View Project</p>
+            </div>
+          
+        </div>
+          <div data-aos="fade-up" data-aos-delay="400" style="border: 1px solid gray; border-radius: 20px;   background-color: rgb(38, 8, 65);">
+          
+          <div>  <img style="object-fit: cover;height: 200px;width: 400px;border-radius: 20px 20px 0 0;"  src="./assets/portfolio-img-4.jpg" alt="" /></div>
+            <h1 style="font-weight: bolder;" class="p-3 text-2xl">Tailwind Website</h1>
+            <p style="color: rgb(240, 203, 240)" class="p-3">A creative web concept designed with modern  styling, interactive elements and attractive visuals.</p>
+            <div style="color: violet;" class="flex p-3 gap-4">
+              <button>HTML</button>
+              <button>CSS</button>
+              <p>View Project</p>
+            </div>
+          
+        </div>
+      </div>
+    </section>
+
+
+
+
+<section id="journey" style="background-color: rgb(19, 2, 33); padding: 70px 0; color: white;">
+
+    <p data-aos="fade-up" class="text-center mb-5 " style="color: violet;letter-spacing: 2px;">
+        MY CREATIVE JOURNEY
+    </p>
+
+    <h1 style="font-family: 'Playfair Display', serif;" data-aos="fade-up" class="text-center text-5xl mb-16">
+        Learning & <span style="color: violet;">Growing</span>
+    </h1>
+
+    <div  class="mx-[auto] border-l-2 pl-10" style="border-color: violet; width: 800px;">
+
+        <div  data-aos="fade-right" class="mb-10 p-8 rounded-2xl border journey-card" style="background-color: rgb(38, 8, 65); border-color: rgb(224, 169, 224);">
+
+            <h2 class="text-2xl mb-4 font-bold" style="color: violet;">
+                01 — Discovering Web Development
+            </h2>
+
+            <p style="color: rgb(240, 203, 240); line-height: 2rem;">
+                Started exploring HTML and understanding how websites are structured. Every new tag <br> became a new possibility.
+            </p>
+
+        </div>
+
+        <div data-aos="fade-left" class="mb-10 p-8 rounded-2xl border journey-card" style="background-color: rgb(38, 8, 65); border-color: rgb(224, 169, 224);">
+
+            <h2 class="text-2xl mb-4 font-bold" style="color: violet;">
+                02 — Styling with CSS
+            </h2>
+
+            <p style="color: rgb(240, 203, 240); line-height: 2rem;">
+                Learned to transform simple web pages into beautiful designs using colours, layouts, typography and animations.
+            </p>
+
+        </div>
+
+        <div data-aos="fade-right"class="mb-10 p-8 rounded-2xl border journey-card" style="background-color: rgb(38, 8, 65); border-color: rgb(224, 169, 224);">
+
+            <h2 class="text-2xl mb-4 font-bold" style="color: violet;">
+                03 — Exploring Frameworks
+            </h2>
+
+            <p style="color: rgb(240, 203, 240); line-height: 2rem;">
+                Exploring Bootstrap and Tailwind to create more modern layouts and design experiences.
+            </p>
+
+        </div>
+
+        <div data-aos="fade-left" class="p-8 rounded-2xl border journey-card" style="background-color: rgb(38, 8, 65); border-color: rgb(224, 169, 224);">
+
+            <h2 class="text-2xl mb-4 font-bold" style="color: violet;">
+                04 — Creating My Own Style
+            </h2>
+
+            <p style="color: rgb(240, 203, 240); line-height: 2rem;">
+                Combining my love for art and web development to build unique, creative and meaningful projects.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="artwork" style="background-color: rgb(19, 2, 33);" class="py-20">
+
+    <p data-aos="fade-up" class="text-center mb-5 " style="color: violet;letter-spacing: 2px;">
+        BEYOND THE SCREEN
+    </p>
+
+    <h1 style="font-family: 'Playfair Display', serif;" data-aos="fade-up" class="text-center text-5xl mb-6">
+        My <span style="color: violet;">Artwork</span>
+    </h1>
+
+    <p data-aos="fade-up" class="text-center mb-12" style="color: rgb(240, 203, 240);">
+        A little collection of imagination, colours and creativity.
+    </p>
+
+    <div class="grid grid-cols-3 mx-[140px] gap-6">
+
+     
+        <div  data-aos="zoom-in" class="art-card relative h-[350px] rounded-2xl overflow-hidden "
+             style=" border: 2px solid violet; transition: 3s ease;">
+
+            <img
+                class="w-full h-full object-cover"
+                src="./assets/kathakali.jpg"
+                alt="Art and painting"
+            >
+
+            <div class="art-label">
+                Colours of Imagination
+            </div>
+
+        </div>
+
+      
+        <div data-aos="zoom-in" data-aos-delay="100" class="art-card relative h-[350px] rounded-2xl overflow-hidden border"
+             style=" border: 2px solid violet;transition: 3s ease;">
+
+            <img
+                class="w-full h-full object-cover"
+                src="./assets/pencil-sketch.jpg"
+                alt="Portrait"
+            >
+
+            <div class="art-label">
+                Portrait Studies
+            </div>
+
+        </div>
+
+       
+        <div data-aos="zoom-in" data-aos-delay="200" class="art-card relative h-[350px] rounded-2xl overflow-hidden border"
+             style=" border: 2px solid violet;transition: 3s ease;">
+
+            <img
+                class="w-full h-full object-cover"
+                src="./assets/mural.jpg"
+                alt="Painting"
+            >
+
+            <div class="art-label">
+                Creative Moments
+            </div>
+
+        </div>
+
+       
+        <div data-aos="zoom-in" data-aos-delay="100" class="art-card relative h-[350px] rounded-2xl overflow-hidden border"
+             style=" border: 2px solid violet;transition: 3s ease;">
+
+            <img style="object-position: bottom;"
+                class="w-full h-full object-cover"
+                src="./assets/museum.jpg"
+                alt="Nature"
+            >
+
+            <div class="art-label">
+                Nature & Serenity
+            </div>
+
+        </div>
+      
+        <div data-aos="zoom-in" data-aos-delay="200" class="art-card relative h-[350px] rounded-2xl overflow-hidden border"
+             style=" border: 2px solid violet;transition: 3s ease;">
+
+            <img
+                class="w-full h-full object-cover"
+                src="./assets/glitter.jpg"
+                alt="Nature"
+            >
+
+            <div class="art-label">
+              Glitter Art
+            </div>
+
+        </div>
+
+        <div data-aos="zoom-in" data-aos-delay="300" class="art-card relative h-[350px] rounded-2xl overflow-hidden border"
+             style=" border: 2px solid violet;transition: 3s ease;">
+
+            <img
+                class="w-full h-full object-cover"
+                src="./assets/abstract.jpg"
+                alt="Nature"
+            >
+
+            <div class="art-label">
+                Abstract
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<section class="px-10 py-20 text-center" data-aos="fade-up">
+
+    <div class="mx-auto  p-12"
+         style="background-color: rgb(38, 8, 65);  width: 100%;transition: 3s ease;">
+
+    
+
+        <h2 class="text-4xl font-semibold mb-6"
+            style="color: white; font-family: 'Playfair Display'; line-height:3rem;">
+            "Creativity is where <span style="color: violet;font-style: italic;">technology</span> meets <br> <span style="color: violet;font-style: italic;">imagination</span>."
+        </h2>
+
+        <p class="text-sm tracking-widest"
+           style="color:rgb(224, 169, 224);">
+           Code with passion. Create with imagination. ♡
+        </p>
+
+    </div>
+
+</section>
+
+
+
+
+
+<section id="contact" class="px-10 py-20">
+
+    <div class="mx-auto rounded-3xl p-12 text-center"
+         data-aos="zoom-in"
+         style="background-color: rgb(19, 2, 33); border: 1px solid rgb(71, 52, 94); max-width: 850px; transition: 3s ease;">
+
+        <div style="letter-spacing: 2px;" class="mb-5 text-sm "
+             style="color: violet;">
+            LET'S CONNECT
+        </div>
+
+        <h2 class="text-4xl font-semibold mb-5"
+            style="font-family: 'Playfair Display';">
+            Get In <span style="color: violet;">Touch</span>
+        </h2>
+
+        <p class="mb-8"
+           style="color: rgb(181, 166, 201); line-height: 1.8;">
+            Have an idea, a creative thought or just
+            want to say hello? I'd love to hear from you.
+            Let's create something beautiful together.
+        </p>
+
+        <form class="flex flex-col gap-5">
+
+            <input type="text" placeholder="Your Name" required
+                   class="w-full p-4 rounded-xl outline-none contact-input">
+
+            <input type="email" placeholder="Your Email" required
+                   class="w-full p-4 rounded-xl outline-none contact-input">
+
+            <textarea placeholder="Your Message..." required
+                      class="w-full p-4 rounded-xl outline-none contact-input"></textarea>
+
+            <button type="submit"
+                    class="rounded-full px-7 py-4 font-semibold contact-btn"
+                    style="background-color: violet; color: rgb(23, 12, 37);">
+                Send Message <i class="fa-solid fa-paper-plane ml-2"></i>
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+
+
+<footer class="px-10 py-10 text-center"
+        style="background-color: rgb(16, 13, 28); border-top: 1px solid rgb(48, 36, 66);">
+
+    <div class="text-3xl font-semibold mb-5"
+         style="font-family: 'Playfair Display'; color: violet;">
+        Aathira B.
+    </div>
+
+    <p style="color: rgb(181, 166, 201);">
+        Web Developer & Artist
+    </p>
+
+    <div class="flex justify-center gap-4 my-7">
+
+        <a href="#" class="social-icon">
+            <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="#" class="social-icon">
+            <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="#" class="social-icon">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#" class="social-icon">
+            <i class="fa-regular fa-envelope"></i>
+        </a>
+
+    </div>
+
+    <p class="text-sm"
+       style="color: rgb(181, 166, 201);">
+        &copy; 2026 Aathira B. | Made with ♡ & creativity
+    </p>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </body>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+  AOS.init();
+</script>
+</html>
